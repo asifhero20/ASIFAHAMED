@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>1 Year Anniversary Asif ❤ Kala</title>
+  <style>
+    /* Remove background gradient */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Background video */
+    #bgVideo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Overlay to darken video */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4); /* Dark overlay for text readability */
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 25px rgba(255, 0, 102, 0.3);
+      margin-bottom: 24px;
+      padding: 24px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      margin: 0;
+      color: #ff77b9;
+      text-shadow: 0 0 20px #ff4f8b;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #ddd;
+      margin-top: 6px;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 18px;
+    }
+
+    .timebox {
+      padding: 14px 20px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgb(231, 12, 147);
+      border-radius: 14px;
+      min-width: 80px;
+      text-align: center;
+    }
+
+    .timebox .num {
+      display: block;
+      font-size: 26px;
+      font-weight: bold;
+      color: rgb(215, 18, 123);
+    }
+
+    .timebox .lbl {
+      font-size: 12px;
+      color: #ccc;
+    }
+
+    .letter {
+      line-height: 1.7;
+      font-size: 18px;
+    }
+
+    .hearts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      justify-items: center;
+      padding: 20px;
+    }
+
+    .heart-frame {
+      width: 160px;
+      height: 160px;
+      clip-path: path("M 80 25 C 80 -5, 0 -5, 0 45 C 0 90, 80 150, 80 160 C 80 150, 160 90, 160 45 C 160 -5, 80 -5, 80 25 Z");
+      border: 3px solid #ff4f8b;
+      box-shadow: 0 0 20px rgba(255,79,139,0.6);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .heart-frame:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 30px rgba(255, 118, 180, 0.9);
+    }
+
+    .heart-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .btn {
+      background: #ff4f8b;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 12px;
+      margin: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background: #ff77b9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .music-top-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+  background: #ff4f8b;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.music-top-btn:hover {
+  background: #ff77b9;
+}
+
+  </style>
+</head>
+<body>
+  
+  <!-- 🔥 Background Video -->
+  <video autoplay muted loop id="bgVideo">
+    <source src="c:\Users\HP 850 G8\Downloads\LOVE\Romantic_Couple_Silhouette_stock_videos_Free_stock_footage_F.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- 🌑 Dark Overlay -->
+  <div class="overlay"></div>
+  <!-- 🎵 Fixed Music Button at Top Right -->
+<button class="music-top-btn" id="musicBtn">🎵 Play Music</button>
+
+
+  <audio id="song" src="c:\Users\HP 850 G8\Downloads\LOVE\Climax.mp3" loop></audio>
+
+  <!-- Floating hearts background -->
+  <div class="hearts-bg">
+    <span style="left:10%; animation-delay:0s; animation-duration:8s;"></span>
+    <span style="left:30%; animation-delay:2s; animation-duration:10s;"></span>
+    <span style="left:50%; animation-delay:4s; animation-duration:12s;"></span>
+    <span style="left:70%; animation-delay:1s; animation-duration:9s;"></span>
+    <span style="left:90%; animation-delay:3s; animation-duration:11s;"></span>
+  </div>
+  <!-- Floating hearts background -->
+  <div class="heart-bg">
+    <span style="left:10%; animation-duration:12s;"></span>
+    <span style="left:20%; animation-duration:10s;"></span>
+    <span style="left:40%; animation-duration:14s;"></span>
+    <span style="left:60%; animation-duration:9s;"></span>
+    <span style="left:80%; animation-duration:11s;"></span>
+  </div>
+  <div class="container">
+    <div class="card">
+      <h1>Happy 1st Anniversary ❤</h1>
+      <p class="subtitle">Asif & Kala — Together since Sep 16, 2024</p>
+      <div class="countdown">
+        <div class="timebox"><span id="d" class="num">--</span><span class="lbl">Days</span></div>
+        <div class="timebox"><span id="h" class="num">--</span><span class="lbl">Hours</span></div>
+        <div class="timebox"><span id="m" class="num">--</span><span class="lbl">Minutes</span></div>
+        <div class="timebox"><span id="s" class="num">--</span><span class="lbl">Seconds</span></div>
+      </div>
+    </div>
+
+    <div class="card letter">
+      
+      <h2>My Dearest Kala 💌</h2>
+      <p>
+        Today marks 365 days of love, trust, and happiness with you.  
+        The moment you said "Yes" changed my world forever.  
+        You bring light, laughter, and meaning to my life. 
+      </p>
+       Sep 16, 2024 "Yes" day 💌
+       ( Everything felt special from that day on)
+        <P>First Date 12.12.24 🍦
+          That nervous-happy first meet.</P>
+      <p>
+        This first anniversary is just the beginning of our forever.  
+        I promise to love you, stand by you, and cherish you every single day.  
+        ❤ Yours always, Asif
+      </p>
+    </div>
+
+    <!-- Heart Frame Gallery -->
+    <div class="card">
+      <h2 style="text-align:center; color:#ff9fd6;">💖 Our Precious Memories 💖</h2>
+      <div class="hearts">
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-14 at 14.02.12_870f7056.jpg"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-14 at 14.00.05_58bd1499.jpg" alt="Memory 2"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-14 at 13.59.24_3d4cb273.jpg" alt="Memory 3"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-14 at 13.59.05_04ce9f9d.jpg" alt="Memory 4"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\2025_08_09_16_29_IMG_1827.JPG" alt="Memory 5"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-14 at 14.01.45_8dc54be1.jpg" alt="Memory 6"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-14 at 14.06.15_d14d1158.jpg" alt="Memory 7"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-15 at 11.13.24_603cec92.jpg" alt="Memory 8"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-15 at 11.13.23_e94205eb.jpg" alt="Memory 8"></div>
+        <div class="heart-frame"><img src="c:\Users\HP 850 G8\Downloads\LOVE\WhatsApp Image 2025-09-15 at 11.13.19_58ad2934.jpg" alt="Memory 8"></div>
+      </div>
+    </div>
+
+    <section class="card" style="text-align:center;">
+<button class="btn" id="showMsgBtn">💌 Show Secret Message</button>
+<p id="secretMsg" style="display:none;">You are my everything OI pondati oneke theriyum naan eppothule irunthu ungele one side ah lv pannendu.2020 end le eanekku ungemela lv vanthichu naan ungekite 2021 le sonnen athukku nege apdi ipdindu rombe naal enne kake vechitinge but naan patte kashtem laam veen pohele anthe naal 2024.09.16 MONDAY eanlife le nenchi paake mudiyaathe naal rombe happy ah irnthn. athukku muntheye naal sunday morning neege enekku cl panning cl panni hellondu sollitu nanthandu sollitu vechitinge. 1st time neege eankoode phone panni peasinethu aannekithan. Monday evenging aser oru 4 mani irukkum naan ungele lv pandrendu sonninge naan eangede vaaselukku munnuku kunthikitu unge koode peasinen  appe naan sandhose patte maathiri eande valnaalle koode sandhose pattethulle romebe sandhose pattn eande kadhal jaithudichundu rombe rombe happy.anndaile irunthu innu varekkim evlo pirechineyelam vanthu irukku but namekulle irunthe understanding matuum konjem koode koreyeve ille.  avlo lv nan ungele epdiyelam one side ah lv pannendu ongelukke rombe nalla theriyum. overu naalum eanguvn ende kadhale eah puringipiyandu.but eatho ellam oru nallethukuthan avlo kashte pattethuku alhamdulillah rombe happy ah irukkn ma. i love you so much 🩷 eande lv eah eathukittu ean koode vaalnaaal  fullah kashtepade vanthe ungelukku jazakallahair . again you are my everything, you are my happiness,you are my soul, my wife everything ma inneyoade nammo lv panni cheriya 1 year aahuthu nammo rendu perum eathune varushem vaalvomndu theriyathu but vaalre naal varekkim ipdiyo innum paasema lv pannenum cheriya, rombe sandhosema vaalenum onna irukkenum eppeyum, yaarukahevum nammele name vittu kudukke koodathu, yar sonnalum unekku naan enekku nee than athu marathu. eande love eh eathukittethkku rombe sandhosem ennekkahe neege inthe 1 year le rombe change panni irukeenge athu ellaraleyum elaathu ma sha allah. athukkahevum jazakallahair and innum type pannikitte pohelam avlo irukku but websitele overah pona avlo nall irukadhu 😚so ithode mudichikirendi pondati. 
+i love you so much di chlle kutty😘
+. ❤️
+</p>
+<audio id="song" preload="auto"><source src="" type="audio/mpeg"></audio>
+</section>
+</div>
+
+    <footer>
+      Made with infinite ❤ by Asif for Kala 2025
+    </footer>
+  </div>
+
+  <script>
+    // Countdown
+    const goal = new Date("2025-09-16T00:00:00+05:30");
+    function updateCountdown(){
+      const now = new Date();
+      let diff = goal - now;
+      if(diff < 0) diff = 0;
+      const d = Math.floor(diff / (1000*60*60*24));
+      const h = Math.floor(diff / (1000*60*60)) % 24;
+      const m = Math.floor(diff / (1000*60)) % 60;
+      const s = Math.floor(diff / 1000) % 60;
+      document.getElementById("d").textContent = d;
+      document.getElementById("h").textContent = h;
+      document.getElementById("m").textContent = m;
+      document.getElementById("s").textContent = s;
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+
+
+    
+    // Surprise typing
+    function showSecret() {
+      const secret = document.getElementById("secret");
+      const message = "You are my forever, my happiness, my dream come true. ❤️";
+      secret.style.display = "block";
+      secret.textContent = ""; // reset if clicked again
+
+      let i = 0;
+      const typing = setInterval(() => {
+        secret.textContent += message[i];
+        i++;
+        if (i === message.length) {
+          clearInterval(typing);
+        }
+      }, 80);
+    }
+
+    // Music
+    function toggleMusic() {
+      const music = document.getElementById("bg-music");
+      if (music.paused) {
+        music.play();
+      } else {
+        music.pause();
+      }
+    }
+
+const musicBtn=document.getElementById('musicBtn');
+const audio=document.getElementById('song');
+musicBtn.addEventListener('click',async ()=>{
+try{
+if(audio.paused){await audio.play(); musicBtn.textContent='⏸ Pause Music';}
+else{audio.pause(); musicBtn.textContent='🎵 Play Music';}
+}catch(e){alert('Add a valid MP3 file in the code.');}
+});
+
+
+const showMsgBtn=document.getElementById('showMsgBtn');
+const secretMsg=document.getElementById('secretMsg');
+showMsgBtn.addEventListener('click',()=>{
+secretMsg.style.display = secretMsg.style.display==='none'?'block':'none';
+});
+  </script>
+</body>
+</html>
